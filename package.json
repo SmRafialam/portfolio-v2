@@ -1,0 +1,9 @@
+{
+  "name": "portfolio-v2",
+  "version": "1.0.0",
+  "private": true,
+  "description": "S. M. Rafi Alam — 3D interactive portfolio",
+  "scripts": {
+    "dev": "npx --yes serve . -l 3000"
+  }
+}
