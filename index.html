@@ -54,11 +54,10 @@ nav a{text-decoration:none;padding:2px 0;opacity:.8}nav a:hover{opacity:1}
 .ring{position:absolute;left:50%;top:50%;transform-style:preserve-3d}
 .card{position:absolute;backface-visibility:hidden;border-radius:10px;overflow:hidden;box-shadow:0 20px 40px #0009;border:1px solid #ffffff18;background:#111}
 .card img{width:100%;height:100%;object-fit:cover;object-position:top;pointer-events:none}
-.portrait{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:min(80%,660px);aspect-ratio:433/677;z-index:2;pointer-events:none}
-.portrait::before{content:"";position:absolute;left:50%;top:38%;width:130%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--a2) 40%,transparent),color-mix(in srgb,var(--a1) 18%,transparent) 45%,transparent 70%);filter:blur(10px)}
+.portrait{position:absolute;left:50%;bottom:1.5%;transform:translateX(-50%);width:min(56vh,460px);aspect-ratio:1;z-index:2;pointer-events:none;border-radius:50%;padding:5px;background:conic-gradient(from var(--spin,0deg),var(--a1),var(--a2),var(--a3),var(--a1));animation:spin 8s linear infinite;box-shadow:0 0 80px color-mix(in srgb,var(--a2) 45%,transparent),0 0 160px color-mix(in srgb,var(--a1) 30%,transparent)}
 @property --spin{syntax:"<angle>";inherits:false;initial-value:0deg}
 @keyframes spin{to{--spin:360deg}}
-.portrait img{position:relative;width:100%;height:100%;object-fit:contain;object-position:bottom;filter:drop-shadow(0 20px 40px rgba(0,0,0,.35))}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;border-radius:50%;background:#0b0f18;filter:contrast(1.05)}
 .intro{position:absolute;left:max(4vw,16px);bottom:8%;z-index:5;max-width:440px}
 .intro h1{font-size:clamp(42px,5.6vw,72px);margin:12px 0 22px}
 .intro h1 em{background:linear-gradient(90deg,var(--a1),var(--a2),var(--a3));-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.08em}
@@ -241,7 +240,6 @@ footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;paddin
 [data-mode=light]{color-scheme:light;--bg:#f5f7fb;--bg2:#ffffff;--ink:#0d1526;--mute:#5b6577;--line:#e1e6ef;--blue:#3b6fd8;--blue2:#23458f;--ice:#2f5fd0;--glow:#e8eefc;--soft:#e9efff;--a1:#3b82f6;--a2:#8b5cf6;--a3:#06b6d4}
 [data-mode=light] .blob{mix-blend-mode:multiply;opacity:.22}
 [data-mode=light] .floor{opacity:.18}
-[data-mode=light] .portrait img{filter:drop-shadow(0 20px 40px rgba(20,30,60,.18))}
 [data-mode=light] .arch .eyebrow,[data-mode=light] .arch h2,[data-mode=light] .arch .sign{color:#fff}
 [data-mode=emerald]{--bg:#06141a;--bg2:#0b1f24;--line:#163238;--blue:#1f7a64;--blue2:#124a3f;--ice:#8ff0cf;--glow:#0e2b2c;--soft:#d6f5ea;--mute:#8aa6a0;--a1:#10b981;--a2:#06b6d4;--a3:#3b82f6}
 [data-mode=burgundy]{--bg:#150b16;--bg2:#1f1220;--line:#36203a;--blue:#8a2f55;--blue2:#521c3a;--ice:#ffc1b0;--glow:#2e1430;--soft:#f8dde0;--mute:#ad97a6;--a1:#e11d48;--a2:#f97316;--a3:#a855f7}
@@ -256,7 +254,7 @@ body,.hero,.arch,.cta,.work,.panel,.chip{transition:background-color .6s,border-
   .meta,nav,.quote,.hint{display:none}
   .intro{bottom:5%;right:16px}
   .intro h1{margin:8px 0 16px}
-  .portrait{height:62%;bottom:24%}
+  .portrait{width:min(68vw,300px);bottom:32%}
   .blob{filter:blur(60px)}
   .step{grid-template-columns:minmax(0,1fr)}.step:nth-child(even) .shot{order:0}
   .stat small{max-width:140px}
@@ -286,7 +284,7 @@ body,.hero,.arch,.cta,.work,.panel,.chip{transition:background-color .6s,border-
 
   <div class="stage" id="stage" aria-label="Project gallery, drag to spin"><div class="ring" id="ring"></div></div>
 
-  <div class="portrait"><img class="rise" style="animation-delay:.35s" src="assets/rafi-cutout.png" alt="S. M. Rafi Alam"></div>
+  <div class="portrait"><img class="rise" style="animation-delay:.35s" src="assets/rafi.jpg" alt="S. M. Rafi Alam"></div>
 
   <div class="intro">
     <div class="eyebrow rise" style="animation-delay:.5s">Hi, I'm S. M. Rafi Alam</div>
