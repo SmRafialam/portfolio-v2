@@ -1,9 +1,25 @@
 {
   "name": "portfolio-v2",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
-  "description": "S. M. Rafi Alam — 3D interactive portfolio",
   "scripts": {
-    "dev": "npx --yes serve . -l 3000"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "next": "^15.5.31",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.7",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^15.5.31",
+    "typescript": "^6.0.3"
   }
 }
